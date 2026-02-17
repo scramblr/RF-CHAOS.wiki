@@ -1,4 +1,4 @@
-# Welcome to The KNOWN WORKING DEVICES List For The RF-CHAOS App
+# KNOWN WORKING DEVICE LIST FOR RF-CHAOS APP
 
 My goal is to make as little work for myself as possible, so hopefully you'll help me by adding the device you tried RF-CHAOS on to it!
 One of the most important things about a project like this is making it work on as many devices as possible, so any help is appreciated.
